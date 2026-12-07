@@ -13,25 +13,13 @@ A [Claude Code](https://code.claude.com) plugin that helps you find gigs on [Use
 - **Pricing per whole job**, because that is how Useme works: complexity assessment, market range, price, optional discount within a sensible norm.
 - **Copyright terms and delivery days** chosen from your preferences and the job description.
 - **Offers that sound human**: short, starting from the client's problem, with one relevant example and one question at the end.
-- **Cheap browsing**: WebFetch/curl first, the browser only for the form, login, or when the site blocks lightweight requests (or when you ask for it).
+- **Cheap browsing**: Plain page fetching first, the browser only for the form, login, or when the site blocks lightweight requests (or when you ask for it).
 - **Profile updates** from a new GitHub state or CV (`/useme:useme-profil`) with a before/after table for your approval.
 - **Asks when unsure** and never guesses rates, deadlines or your experience.
 
 ## Installation
 
-```bash
-git clone https://github.com/TechniKsawery/useme-plugin ~/useme-plugin
-claude --plugin-dir ~/useme-plugin
-```
-
-Permanently, through a marketplace:
-
-```bash
-claude plugin marketplace add TechniKsawery/useme-plugin
-claude plugin install useme@moje-pluginy
-```
-
-After editing files, run `/reload-plugins` in the session.
+Add this repository as a plugin in Claude Code by following the official instructions: https://code.claude.com/docs/en/plugins. The plugin id is `useme`, the repository is `TechniKsawery/useme-plugin`. After editing plugin files, reload plugins in the session with `/reload-plugins`.
 
 ## Usage
 
@@ -60,9 +48,12 @@ The skill's instructions are written in Polish, so it works best with Polish-lan
 - It never types passwords; you log in yourself.
 - **Compliance with Useme's terms is your responsibility.** Do not use the plugin to mass-spam offers.
 
-## Privacy
+## Data and privacy
 
-Your criteria, CV data and project catalog live in `~/.claude/useme/criteria.json`, outside the repository. Do not commit that file.
+- Your criteria, CV data and project catalog live **locally** in `~/.claude/useme/criteria.json`, outside the repository. Do not commit that file. The plugin has no server and no telemetry, and the author receives none of your data.
+- **External services the plugin talks to:** `useme.com` (reading job pages; submitting offers *only after you approve them*, through your own logged-in browser) and `github.com` (reading your public profile and repositories). Nothing else.
+- Passwords and payment details are never requested or stored; you log in yourself.
+- Full details: [PRIVACY.md](PRIVACY.md) · Terms of use: [TERMS.md](TERMS.md)
 
 ## Limitations
 
@@ -81,4 +72,4 @@ skills/useme/     SKILL.md, criteria.template.json
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). Privacy: [PRIVACY.md](PRIVACY.md). Terms: [TERMS.md](TERMS.md).

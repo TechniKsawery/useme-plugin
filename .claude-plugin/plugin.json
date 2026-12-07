@@ -1,7 +1,7 @@
 {
   "name": "useme",
-  "version": "0.1.1",
-  "description": "Wyszukiwanie zleceń na Useme wg Twoich kryteriów, wycena, pisanie i wysyłanie ofert (prawa autorskie, liczba dni) - z pytaniem, gdy Claude nie jest pewien.",
+  "version": "0.1.2",
+  "description": "Unofficial assistant for Useme freelancers: finds gigs by your criteria, prices them per job, picks copyright terms and delivery days, drafts offers and fills the form - always asking before sending. | Wyszukiwanie zleceń na Useme wg Twoich kryteriów, wycena, oferty i formularze, z pytaniem, gdy Claude nie jest pewien.",
   "author": {
     "name": "Ksawery Bloch",
     "url": "https://github.com/TechniKsawery"
@@ -9,11 +9,21 @@
   "keywords": [
     "useme",
     "freelance",
+    "gigs",
+    "offers",
+    "proposals",
+    "automation",
     "zlecenia",
     "oferty",
     "automatyzacja"
   ],
   "homepage": "https://github.com/TechniKsawery/useme-plugin",
   "repository": "https://github.com/TechniKsawery/useme-plugin",
-  "license": "MIT"
+  "license": "MIT",
+  "displayName": "Useme Offer Assistant",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://github.com/TechniKsawery/useme-plugin/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/TechniKsawery/useme-plugin/issues",
+  "documentationUrl": "https://github.com/TechniKsawery/useme-plugin#readme",
+  "termsOfServiceUrl": "https://github.com/TechniKsawery/useme-plugin/blob/main/TERMS.md"
 }

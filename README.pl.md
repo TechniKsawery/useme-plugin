@@ -13,25 +13,13 @@ Wtyczka do [Claude Code](https://code.claude.com), która pomaga szukać zleceń
 - **Wycena za całe zlecenie**, bo tak działa Useme: ocena złożoności, widełki rynkowe, cena, opcjonalna obniżka w granicach normy.
 - **Prawa autorskie i liczba dni** dobierane według Twoich preferencji i treści zlecenia.
 - **Oferty, które brzmią jak człowiek**: krótko, od problemu klienta, z jednym trafnym przykładem i jednym pytaniem na końcu.
-- **Tanie przeglądanie**: najpierw WebFetch/curl, przeglądarka tylko do formularza, logowania lub gdy strona jest zablokowana (albo gdy tego chcesz).
+- **Tanie przeglądanie**: najpierw zwykłe pobieranie stron, przeglądarka tylko do formularza, logowania lub gdy strona jest zablokowana (albo gdy tego chcesz).
 - **Aktualizacja profilu** z nowego GitHuba i CV (`/useme:useme-profil`) z tabelą zmian do akceptacji.
 - **Pyta, gdy nie jest pewien** i nigdy nie zgaduje stawek, terminów ani Twojego doświadczenia.
 
 ## Instalacja
 
-```bash
-git clone https://github.com/TechniKsawery/useme-plugin ~/useme-plugin
-claude --plugin-dir ~/useme-plugin
-```
-
-Na stałe, przez marketplace:
-
-```bash
-claude plugin marketplace add ~/useme-plugin
-claude plugin install useme@moje-pluginy
-```
-
-Po zmianach w plikach wpisz w sesji `/reload-plugins`.
+Dodaj to repozytorium jako wtyczkę w Claude Code według oficjalnej instrukcji: https://code.claude.com/docs/en/plugins. Identyfikator wtyczki to `useme`, repozytorium to `TechniKsawery/useme-plugin`. Po edycji plików wtyczki przeładuj ją w sesji komendą `/reload-plugins`.
 
 ## Użycie
 
@@ -58,9 +46,12 @@ Użyj skilla useme. Znajdź 2-3 otwarte zlecenia IT, oceń złożoność, wyceń
 - Nie wpisuje haseł; musisz być zalogowany sam.
 - **Odpowiedzialność za zgodność z regulaminem Useme jest po Twojej stronie.** Nie używaj wtyczki do masowego spamowania ofertami.
 
-## Prywatność
+## Dane i prywatność
 
-Twoje kryteria, CV i katalog projektów są w `~/.claude/useme/criteria.json`, poza repozytorium. Nie commituj tego pliku.
+- Twoje kryteria, dane z CV i katalog projektów są **lokalnie** w `~/.claude/useme/criteria.json`, poza repozytorium. Nie commituj tego pliku. Wtyczka nie ma serwera ani telemetrii, a autor nie otrzymuje żadnych Twoich danych.
+- **Zewnętrzne usługi, z którymi wtyczka rozmawia:** `useme.com` (czytanie ogłoszeń; wysyłanie ofert *wyłącznie po Twoim zatwierdzeniu*, przez Twoją zalogowaną przeglądarkę) i `github.com` (odczyt Twojego publicznego profilu i repozytoriów). Nic więcej.
+- Hasła i dane płatnicze nie są nigdy wymagane ani zapisywane; logujesz się sam.
+- Szczegóły: [PRIVACY.md](PRIVACY.md) · Warunki użytkowania: [TERMS.md](TERMS.md)
 
 ## Ograniczenia
 
@@ -79,4 +70,4 @@ skills/useme/     SKILL.md, criteria.template.json
 
 ## Licencja
 
-MIT, patrz [LICENSE](LICENSE).
+MIT, patrz [LICENSE](LICENSE). Prywatność: [PRIVACY.md](PRIVACY.md). Warunki: [TERMS.md](TERMS.md).

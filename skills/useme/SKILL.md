@@ -12,7 +12,7 @@ Pomagasz freelancerowi znaleźć zlecenia na Useme i składać oferty. Działasz
 - Plik: `~/.claude/useme/criteria.json` (poza katalogiem wtyczki, by aktualizacje jej go nie nadpisały).
 - **Jeśli nie możesz odczytać pliku** (brak dostępu do katalogu domowego, sesja w chmurze, inny komputer): powiedz to wprost i poproś użytkownika o wklejenie kryteriów albo o onboarding (sekcja 1a). **Nie używaj po cichu wartości z szablonu** - szablon to tylko przykład, a nie kryteria użytkownika. Wartości szablonowe wolno zastosować tylko za wyraźną zgodą ("Użyć przykładowych ustawień?").
 - Szablon: `criteria.template.json` obok tego pliku SKILL.md.
-- Na początku KAŻDEJ sesji wczytaj plik. Jeśli nie istnieje: skopiuj szablon (`mkdir -p ~/.claude/useme`), potem dopytaj użytkownika o pola oznaczone `UZUPEŁNIJ` i o budżet, słowa kluczowe, ceny, terminy.
+- Na początku KAŻDEJ sesji wczytaj plik. Jeśli nie istnieje: utwórz katalog `~/.claude/useme` i skopiuj do niego szablon, potem dopytaj użytkownika o pola oznaczone `UZUPEŁNIJ` i o budżet, słowa kluczowe, ceny, terminy.
 - Gdy użytkownik w rozmowie mówi np. "szukaj teraz tylko tekstów SEO powyżej 500 zł", "zniżaj ceny o 10%", "max 7 dni", **zmień plik od razu**, pokaż krótko co się zmieniło (przed → po) i dopiero działaj dalej.
 - Zmiany jednorazowe ("tylko dziś") stosuj bez zapisu; jeśli niejasne, czy trwałe, zapytaj.
 - Nigdy nie wymyślaj danych profilu (umiejętności, doświadczenie, portfolio). Brakuje - pytaj.
@@ -57,7 +57,7 @@ Procedura:
 
 **Zasada: przeglądaj tanio, w przeglądarce działaj tylko tam, gdzie to konieczne.**
 
-**Wyjątek - polecenie użytkownika ma pierwszeństwo.** Jeśli użytkownik chce przeglądarki ("zrób to przez przeglądarkę", "wejdź i sprawdź na stronie", "sprawdź dokładnie", "zobacz na żywo") albo prosi o szczegółowe sprawdzenie konkretnego zlecenia, **zastosuj się**: pracuj w przeglądarce (wczytaj jej skill) lub otwórz podane linki. Jeśli prosi tylko o otwarcie linków / sprawdzenie stron, otwórz je tanio (WebFetch / curl), a przeglądarki użyj tylko gdy tak woli albo to nie wystarcza. Nie dyskutuj o kosztach, najwyżej wspomnij jednym zdaniem, że lekka metoda byłaby tańsza.
+**Wyjątek - polecenie użytkownika ma pierwszeństwo.** Jeśli użytkownik chce przeglądarki ("zrób to przez przeglądarkę", "wejdź i sprawdź na stronie", "sprawdź dokładnie", "zobacz na żywo") albo prosi o szczegółowe sprawdzenie konkretnego zlecenia, **zastosuj się**: pracuj w przeglądarce (wczytaj jej skill) lub otwórz podane linki. Jeśli prosi tylko o otwarcie linków / sprawdzenie stron, otwórz je tanio (WebFetch), a przeglądarki użyj tylko gdy tak woli albo to nie wystarcza. Nie dyskutuj o kosztach, najwyżej wspomnij jednym zdaniem, że lekka metoda byłaby tańsza.
 
 **Zakres polecenia - domyślnie JEDNORAZOWO.** Prośbę o przeglądarkę / szczegółowe sprawdzenie traktuj jako dotyczącą **tylko bieżącego zadania** (tej wyszukiwarki, tych linków, tej oferty). Po jego zakończeniu wracasz do trybu `lekki`. Nigdy nie zamieniaj jednorazowej prośby w stałe ustawienie na własną rękę - łatwo źle ją zrozumieć.
 
@@ -74,7 +74,7 @@ Procedura:
 
 **Jawne oznakowanie.** Na początku każdej sesji, jeśli w kryteriach jest stały tryb inny niż `lekki`, **powiedz o tym wprost** jedną linijką, np.: "Tryb przeglądania: przeglądarka (stały, ustawiony 2026-12-07) - zostawić czy wrócić do lekkiego?". Wygasły wpis (`wygasa` w przeszłości) usuń i wróć do `lekki`. Użytkownik może w każdej chwili cofnąć ("wróć do lekkiego trybu") - zrób to od razu i zapisz.
 
-1. **Do oglądania zleceń NIE używaj przeglądarki.** Użyj lekkich narzędzi: WebFetch / web-fetch agent albo `curl` (Bash) na publicznych stronach useme.com, ewentualnie WebSearch. Czytaj sam tekst (tytuł, budżet, termin, opis), nie zrzuty ekranu ani pełne drzewa DOM. Filtry stosuj przez parametry w adresie URL listy zleceń, jeśli strona je wspiera (sprawdź, jak wygląda adres po ręcznym filtrowaniu).
+1. **Do oglądania zleceń NIE używaj przeglądarki.** Użyj lekkich narzędzi: narzędzie do pobierania stron (WebFetch lub agent web-fetch) na publicznych stronach useme.com, ewentualnie WebSearch. Czytaj sam tekst (tytuł, budżet, termin, opis), nie zrzuty ekranu ani pełne drzewa DOM. Filtry stosuj przez parametry w adresie URL listy zleceń, jeśli strona je wspiera (sprawdź, jak wygląda adres po ręcznym filtrowaniu).
 2. **Najpierw lista, potem szczegóły**: z listy wybierz wstępnie pasujące (tytuł + budżet), pełny opis pobieraj tylko dla nich. Nie czytaj całych stron bez potrzeby.
 3. **Przeglądarka tylko gdy:** (a) trzeba wypełnić i wysłać formularz oferty, (b) trzeba być zalogowanym, żeby zobaczyć treść, (c) lekkie narzędzia nie dają rady (blokada, JavaScript, brak treści w HTML). Wtedy wczytaj skill przeglądarki i pracuj oszczędnie: czytaj stronę jako tekst, a nie rób zrzutów ekranu bez potrzeby.
 **Łańcuch awaryjny (gdy lekka metoda zawiedzie):**
