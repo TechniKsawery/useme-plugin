@@ -1,0 +1,83 @@
+{
+  "szukane_slowa_kluczowe": [
+    "copywriting",
+    "tłumaczenia"
+  ],
+  "wykluczone_slowa": [
+    "za darmo",
+    "próbka bezpłatna",
+    "konkurs"
+  ],
+  "kategorie": [],
+  "budzet": {
+    "min_pln": 200,
+    "max_pln": null,
+    "waluta": "PLN"
+  },
+  "wycena": {
+    "strategia": "zlozonosc_zlecenia",
+    "procent_budzetu": 85,
+    "obnizka_procent": 0,
+    "dolna_granica_pln": 150,
+    "stawka_godzinowa_pln": null,
+    "uwaga": "Cena jest za całe zlecenie (nie za godzinę). Claude ocenia złożoność i cenę rynkową. obnizka_procent: o ile chcesz zejść poniżej ceny typowej; maks_obnizka_procent to granica \"normy\" - powyżej Claude zapyta.",
+    "stawka_za_1000_znakow_pln": null,
+    "stawka_za_artykul_pln": null,
+    "maks_obnizka_procent": 20
+  },
+  "prawa_autorskie": {
+    "preferencja": "licencja_lub_przeniesienie_po_pelnej_zaplacie",
+    "akceptuj_pelne_przeniesienie": true,
+    "dolicz_do_ceny_procent_za_przeniesienie": 0,
+    "zawsze_pytaj_gdy_klient_zada_wylacznych_praw": true
+  },
+  "termin": {
+    "domyslna_liczba_dni": null,
+    "zapas_procent": 20,
+    "max_dni": 14,
+    "odrzucaj_zlecenia_pilne_ponizej_dni": 1
+  },
+  "profil": {
+    "opis_umiejetnosci": "UZUPEŁNIJ",
+    "doswiadczenie": "UZUPEŁNIJ",
+    "ton_oferty": "profesjonalny, ale ciepły",
+    "podpis": "UZUPEŁNIJ",
+    "github": "UZUPEŁNIJ",
+    "link_portfolio": null,
+    "dostepnosc_start": "UZUPEŁNIJ",
+    "projekty": [
+      {
+        "nazwa": "PRZYKŁAD - zastąp własnymi",
+        "opis": "1-2 zdania, tylko fakty",
+        "technologie": [
+          "python",
+          "fastapi"
+        ],
+        "link": "https://github.com/...",
+        "tagi": [
+          "api",
+          "testy"
+        ],
+        "zrodlo": "github",
+        "pewnosc": "pewny",
+        "reczne": false
+      }
+    ],
+    "ostatnia_aktualizacja": null,
+    "zrodla": []
+  },
+  "limity": {
+    "max_ofert_na_sesje": 10,
+    "auto_send": false
+  },
+  "tryb_przegladania": {
+    "wartosc": "lekki",
+    "trwale": false,
+    "ustawiono": null,
+    "wygasa": null
+  },
+  "oferta": {
+    "gwarancje": [],
+    "uwaga": "np. 'płatność etapami', 'bezpłatna poprawka w 7 dni' - Claude użyje ich w ofertach tylko jeśli je tu wpiszesz"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "moje-pluginy",
+  "owner": {
+    "name": "Ksawery Bloch"
+  },
+  "plugins": [
+    {
+      "name": "useme",
+      "source": "./",
+      "description": "Automatyzacja ofert na Useme"
+    }
+  ]
+}

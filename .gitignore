@@ -1,0 +1,4 @@
+.DS_Store
+criteria.json
+*.zip
+.env

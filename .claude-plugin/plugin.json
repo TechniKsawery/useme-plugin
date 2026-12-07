@@ -1,0 +1,19 @@
+{
+  "name": "useme",
+  "version": "0.1.1",
+  "description": "Wyszukiwanie zleceń na Useme wg Twoich kryteriów, wycena, pisanie i wysyłanie ofert (prawa autorskie, liczba dni) - z pytaniem, gdy Claude nie jest pewien.",
+  "author": {
+    "name": "Ksawery Bloch",
+    "url": "https://github.com/TechniKsawery"
+  },
+  "keywords": [
+    "useme",
+    "freelance",
+    "zlecenia",
+    "oferty",
+    "automatyzacja"
+  ],
+  "homepage": "https://github.com/TechniKsawery/useme-plugin",
+  "repository": "https://github.com/TechniKsawery/useme-plugin",
+  "license": "MIT"
+}
