@@ -1,6 +1,6 @@
 # useme - wtyczka do Claude Code dla freelancerów
 
-🇵🇱 Polski · 🇬🇧 [English version](README.md)
+🇬🇧 [English](README.md) · 🇵🇱 Polski · 🇩🇪 [Deutsch](README.de.md)
 
 Wtyczka do [Claude Code](https://code.claude.com), która pomaga szukać zleceń na [Useme](https://useme.com), wycenia je, dobiera prawa autorskie i termin, pisze oferty i wypełnia formularz. **Nic nie wysyła bez Twojej zgody.**
 

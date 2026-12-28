@@ -1,6 +1,6 @@
 # useme - a Claude Code plugin for freelancers
 
-🇬🇧 English · 🇵🇱 [Polska wersja](README.pl.md)
+🇬🇧 English · 🇵🇱 [Polski](README.pl.md) · 🇩🇪 [Deutsch](README.de.md)
 
 A [Claude Code](https://code.claude.com) plugin that helps you find gigs on [Useme](https://useme.com), price them, choose copyright terms and delivery time, draft offers and fill in the form. **It sends nothing without your approval.**
 
@@ -13,7 +13,7 @@ A [Claude Code](https://code.claude.com) plugin that helps you find gigs on [Use
 - **Pricing per whole job**, because that is how Useme works: complexity assessment, market range, price, optional discount within a sensible norm.
 - **Copyright terms and delivery days** chosen from your preferences and the job description.
 - **Offers that sound human**: short, starting from the client's problem, with one relevant example and one question at the end.
-- **Cheap browsing**: Plain page fetching first, the browser only for the form, login, or when the site blocks lightweight requests (or when you ask for it).
+- **Cheap browsing**: plain page fetching first, the browser only for the form, login, or when the site blocks lightweight requests (or when you ask for it).
 - **Profile updates** from a new GitHub state or CV (`/useme:useme-profil`) with a before/after table for your approval.
 - **Asks when unsure** and never guesses rates, deadlines or your experience.
 
